@@ -1,0 +1,6 @@
+Pair,SVM confusion %,Cluster overlap %,Difference
+cat/deer,6.35,91.8,85.44999999999999
+bird/cat,11.200000000000001,95.6,84.39999999999999
+automobile/bird,2.7,83.2,80.5
+dog/truck,2.7,52.2,49.5
+deer/ship,2.1999999999999997,51.1,48.9

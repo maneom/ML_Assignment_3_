@@ -1,0 +1,11 @@
+Class,SVM recall %,Largest cluster share %,Clusters >10%
+airplane,58.6,30.2,5
+automobile,59.2,28.299999999999997,5
+bird,37.3,28.599999999999998,4
+cat,35.0,29.5,4
+deer,42.6,34.4,3
+dog,40.0,37.6,3
+frog,49.9,40.699999999999996,3
+horse,49.0,32.5,4
+ship,60.5,44.5,2
+truck,55.5,50.6,5
